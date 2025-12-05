@@ -1,0 +1,74 @@
+📄 Starter PRD: Identity & Status Module
+
+🧭 Purpose
+
+To guide users through the process of verifying identity, correcting status, and generating affidavits for sovereign remedy.
+
+🎯 Goals
+
+Provide interactive scripts for SSN and name verification.
+
+Offer a checklist for Birth Certificate authentication.
+
+Generate affidavits for Status Correction and Trust Declaration.
+
+Guide users through DS-4194 and UCC-1 form acquisition.
+
+👥 Target Users
+
+Individuals seeking to correct legal status or assert sovereign identity.
+
+Users preparing documentation for administrative remedy.
+
+🧱 Functional Requirements
+
+Checklist Tab: Step-by-step BC authentication.
+
+Scripts Tab: Launchable scripts for SSN, name, and vital stats.
+
+Forms Tab: Guides for DS-4194 and UCC-1.
+
+Letter Generator: Supports "Debt Discharge" and "Status Correction" modes.
+
+---
+
+## Hidden Identifiers Module
+- **Purpose**: Guide users to uncover file/registration numbers and CUSIP identifiers.  
+- **Goals**:  
+  - Provide step‑by‑step instructions for retrieval.  
+  - Integrate identifiers into affidavit generation.  
+  - Narrate the process as a sovereign rite.  
+- **User Flow**:  
+  - Checklist → Scripted Q&A → Form Guides → Document Integration.  
+- **Integration Points**:  
+  - `data/content.ts`: Add `FILE_NUMBER_STEPS`, `CUSIP_STEPS`.  
+  - `StatusView.tsx`: Add “Hidden Identifiers” tab section.  
+  - `LetterGeneratorView.tsx`: Allow affidavit templates to reference identifiers.  
+
+📚 Content Additions
+
+data/content.ts:
+
+IDENTITY, BC_STEPS, FORM_GUIDES, LEGAL_REFERENCES
+
+types.ts:
+
+AffidavitType, LegalReference, ChecklistItem
+
+🧩 Integration Points
+
+App.tsx: Route wiring for StatusView
+
+StatusView.tsx: Tabbed interface for checklist, scripts, forms
+
+LetterGeneratorView.tsx: Affidavit generation logic
+
+📈 Success Metrics
+
+Completion of checklist steps
+
+Number of affidavits generated
+
+User feedback on clarity and usability
+
+Would you like to expand this PRD into a full ceremonial flow or add a persona-driven walkthrough next?
