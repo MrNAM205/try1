@@ -1,5 +1,5 @@
 import React, { useContext } from 'react';
-import { LayoutDashboard, User, DollarSign, Shield, Library, Package } from 'lucide-react';
+import { LayoutDashboard, User, DollarSign, Shield, Library, Package, Lightbulb } from 'lucide-react';
 import { View } from '../App';
 import { TransparencyContext } from '../context/TransparencyContext';
 
@@ -17,6 +17,7 @@ const Navbar: React.FC<NavbarProps> = ({ view, setView }) => {
     { name: 'Financial', view: 'financial', icon: <DollarSign /> },
     { name: 'Remedy', view: 'remedy', icon: <Shield /> },
     { name: 'Library', view: 'library', icon: <Library /> },
+    { name: 'Clause Generator', view: 'clause-generator', icon: <Lightbulb /> },
     { name: 'Vault', view: 'vault', icon: <Package /> },
   ];
 

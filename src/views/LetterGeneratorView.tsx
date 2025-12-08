@@ -3,6 +3,7 @@ import { AFFIDAVIT_TEMPLATES, LETTER_TEMPLATES } from '../data/content';
 import { AffidavitType, LetterType } from '../types';
 import AffidavitForm from '../components/AffidavitForm';
 import GeneratedAffidavit from '../components/GeneratedAffidavit';
+import FCRA609LetterForm from '../components/FCRA609LetterForm';
 import DynamicLetterForm, { TemplatePlaceholders } from '../components/DynamicLetterForm';
 
 const LetterGeneratorView: React.FC = () => {
@@ -106,12 +107,16 @@ const LetterGeneratorView: React.FC = () => {
                   ))}
                 </select>
             </div>
-            <DynamicLetterForm
-                letterType={letterType}
-                placeholders={placeholders}
-                setPlaceholders={setPlaceholders}
-                onGenerate={handleGenerate}
-            />
+            {letterType === 'FCRA 609 Dispute' ? (
+              <FCRA609LetterForm />
+            ) : (
+              <DynamicLetterForm
+                  letterType={letterType}
+                  placeholders={placeholders}
+                  setPlaceholders={setPlaceholders}
+                  onGenerate={handleGenerate}
+              />
+            )}
           </div>
         )}
       </div>

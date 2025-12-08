@@ -1,4 +1,9 @@
 export const gemini = {
+  /**
+   * Extracts structured data from a raw text instrument.
+   * Best for fast, structured data extraction.
+   * Recommended Model: Gemini 2.5 Flash
+   */
   extractInstrument: async (text: string): Promise<string> => {
     // Simulate API call
     await new Promise(resolve => setTimeout(resolve, 1000));
@@ -30,5 +35,25 @@ export const gemini = {
       error: "Could not parse text",
       text_preview: text.substring(0, 100) + "..."
     });
+  },
+
+  /**
+   * Generates a legal clause with rationale and risk analysis based on a user prompt.
+   * Best for complex reasoning, drafting, and risk analysis.
+   * Recommended Model: Gemini 3 Pro Preview
+   */
+  generateClause: async (prompt: string): Promise<string> => {
+    // Simulate API call to a powerful model like Gemini 3 Pro
+    console.log('Generating clause for prompt:', prompt);
+    await new Promise(resolve => setTimeout(resolve, 1500));
+
+    // Dummy response for demonstration purposes
+    const response = {
+      clause: `For and in consideration of the sum of ten dollars ($10.00), and other good and valuable consideration, the receipt and sufficiency of which is hereby acknowledged, the Releasor does hereby release and forever discharge the Releasee from any and all claims.`,
+      rationale: `This clause establishes that consideration has been exchanged, which is a fundamental requirement for a binding contract. By explicitly stating that the consideration is sufficient, it preempts future disputes over the value exchanged.`,
+      risk: "Low"
+    };
+
+    return JSON.stringify(response, null, 2);
   }
 };

@@ -1,4 +1,4 @@
-export type AffidavitType = "Status Correction" | "Trust Declaration" | "Debt Discharge" | "Endorsement Allonge" | "Lineage Declaration";
+export type AffidavitType = "Status Correction" | "Trust Declaration" | "Debt Discharge" | "Endorsement Allonge" | "Lineage Declaration" | "Accepted for Value";
 export type LetterType = 
   "Vital Records Request" | 
   "Denial Follow-up" | 
@@ -6,7 +6,8 @@ export type LetterType =
   "UCC Filing Inquiry" |
   "Vital Records Specificity Demand" |
   "UCC-1 Collateral Addendum" |
-  "CUSIP Data Verification";
+  "CUSIP Data Verification" |
+  "FCRA 609 Dispute";
 
 export interface LegalReference {
   title: string;

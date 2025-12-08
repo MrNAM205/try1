@@ -251,7 +251,25 @@ export const AFFIDAVIT_TEMPLATES: Record<AffidavitType, string> = {
     
             _________________________
             [Your Name]
-        `
+        `,
+    "Accepted for Value": `
+        ACCEPTED FOR VALUE AND RETURNED FOR SETTLEMENT
+
+        To: [Presenter Name]
+
+        Date: [Date]
+
+        Re: Instrument Dated [Instrument Date], in the amount of $[Instrument Amount], Tracking Number [Tracking Number]
+
+        I, [Your Name], a living soul on the land, hereby accept the above-referenced instrument for value, and return it for settlement and closure of the account.
+
+        This acceptance is made without recourse to me, and all rights are reserved pursuant to UCC 1-308.
+
+        This is a private, commercial transaction between the parties.
+
+        _________________________
+        [Your Name], Secured Party
+    `
 };
 
 export const LETTER_TEMPLATES: Record<LetterType, string> = {
@@ -347,5 +365,39 @@ Dated Date & Maturity Date.
 If this identifier is not a valid CUSIP, please clarify if it corresponds to a Private Placement Number (PPN) or an internal control number used by the issuer. This request is for data verification purposes only and does not constitute a request for new number assignment.
 
 Sincerely,
+`,
+    "FCRA 609 Dispute": `
+[Your Name]
+[Your Address]
+[Your City, State, Zip Code]
+[Your Social Security Number]
+[Your Date of Birth]
+
+[Date]
+
+[Credit Bureau Name]
+[Credit Bureau Address]
+
+RE: Formal Request under FCRA § 609
+
+To Whom It May Concern:
+
+This letter is a formal request under my rights granted by the Fair Credit Reporting Act (FCRA), specifically 15 U.S.C. § 1681g, Section 609. I am demanding that you provide me with a copy of all information in your files concerning me.
+
+I am requesting the following specific items:
+
+1.  All information in your files that has been reported in my name or in any other name associated with my Social Security Number.
+2.  The sources of all information in my file, including the names and addresses of the persons or companies that have reported information about me.
+3.  A complete list of all persons or companies that have requested or received a copy of my credit report in the last two years.
+
+Please provide a copy of the contract that bears my signature, which binds me to the alleged account with [Creditor Name], Account Number: [Account Number].
+
+I am enclosing a copy of my driver's license and a recent utility bill as proof of my identity and address.
+
+I expect a response within the 30-day time limit prescribed by law.
+
+Sincerely,
+
+[Your Name]
 `
 };

@@ -10,10 +10,11 @@ import FinancialView from './views/FinancialView';
 import RemedyView from './views/RemedyView';
 import LegalResourcesView from './views/LegalResourcesView';
 import VaultView from './views/VaultView';
+import ClauseGeneratorView from './views/ClauseGeneratorView';
 
 import './CockpitLayout.css';
 
-export type View = 'dashboard' | 'identity' | 'financial' | 'remedy' | 'library' | 'vault';
+export type View = 'dashboard' | 'identity' | 'financial' | 'remedy' | 'library' | 'vault' | 'clause-generator';
 
 function App() {
   const [view, setView] = useState<View>('dashboard');
@@ -36,6 +37,8 @@ function App() {
         return <LegalResourcesView />;
       case 'vault':
         return <VaultView />;
+      case 'clause-generator':
+        return <ClauseGeneratorView />;
       default:
         return <DashboardView />;
     }

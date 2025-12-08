@@ -1,6 +1,6 @@
 // src/modules/LegalLibrary.tsx
 import { useState, useEffect } from 'react';
-import { getTerms, saveTerm } from '../lib/store';
+import { getTerms } from '../lib/store';
 import type { LegalTerm } from '../domain/LegalTerm';
 
 export function LegalLibrary() {
