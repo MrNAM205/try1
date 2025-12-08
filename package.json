@@ -13,10 +13,16 @@
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
     "@mui/material": "^5.14.18",
+    "@types/file-saver": "^2.0.7",
+    "@types/jszip": "^3.4.0",
+    "file-saver": "^2.0.5",
+    "jszip": "^3.10.1",
     "lucide-react": "^0.292.0",
+    "pdfjs-dist": "^5.4.449",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
-    "recharts": "^2.10.1"
+    "recharts": "^2.10.1",
+    "shepherd.js": "^14.5.1"
   },
   "devDependencies": {
     "@types/react": "^18.2.15",

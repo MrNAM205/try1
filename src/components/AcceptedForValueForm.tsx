@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { AFFIDAVIT_TEMPLATES } from '../data/content';
 import { Copy, FileCheck, PlusCircle } from 'lucide-react';
 import ClauseGeneratorModal from './ClauseGeneratorModal';
+import ExportBundle from './ExportBundle';
 
 const AcceptedForValueForm: React.FC = () => {
   const [presenterName, setPresenterName] = useState('');
@@ -53,7 +54,7 @@ const AcceptedForValueForm: React.FC = () => {
         value={generatedFiling}
         className="w-full h-64 bg-gray-800 text-gray-200 p-2 rounded border border-gray-600"
       />
-      <div className="mt-2 flex justify-end">
+      <div className="mt-2 flex justify-end gap-2">
         <button
           onClick={handleCopyToClipboard}
           className="inline-flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-md shadow-sm text-white bg-blue-600 hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500"
@@ -67,6 +68,7 @@ const AcceptedForValueForm: React.FC = () => {
         <p>Timestamp: {new Date().toISOString()}</p>
         <p>Hash: [Mock Hash: {generatedFiling.substring(0,20)}]</p>
       </div>
+      <ExportBundle documentText={generatedFiling} documentName="A4V_Document.txt" />
     </div>
   );
 

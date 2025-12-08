@@ -1,0 +1,56 @@
+[
+  {
+    "id": "cm-001",
+    "teacher": "Carl Miller",
+    "doctrine": "Constitution as an iron-clad commercial contract.",
+    "summary": "Argues that the U.S. Constitution functions as a binding commercial contract and that government entities must be held to its terms with mathematical precision. All court actions are commercial unless jurisdiction is challenged on constitutional grounds.",
+    "citation": "U.S. Constitution, Article VI, Clause 2 (Supremacy Clause)",
+    "risk": "Contested",
+    "lineage": "Patriot movement, 1990s"
+  },
+  {
+    "id": "cm-002",
+    "teacher": "Carl Miller",
+    "doctrine": "Writs of Mandamus and Quo Warranto",
+    "summary": "Teaches the use of specific writs to compel public officials to perform their duties (Mandamus) or to challenge the legal basis of their authority (Quo Warranto).",
+    "citation": "28 U.S. Code § 1361, Common Law",
+    "risk": "High",
+    "lineage": "Patriot movement, 1990s"
+  },
+  {
+    "id": "ds-001",
+    "teacher": "David Straight",
+    "doctrine": "Affidavit of Repudiation for Status Correction",
+    "summary": "Advocates for filing affidavits to repudiate contracts and legal instruments that bind an individual to U.S. corporate jurisdiction, thereby 'correcting' one's status to that of a sovereign.",
+    "citation": "Contract law principles (rescission, repudiation)",
+    "risk": "Rejected by courts",
+    "lineage": "Sovereign citizen seminars, 2010s"
+  },
+  {
+    "id": "ds-002",
+    "teacher": "David Straight",
+    "doctrine": "Minor Estate Process",
+    "summary": "A process claiming to allow an individual to operate as a 'minor' in commerce, thereby avoiding certain liabilities and obligations by claiming to be a ward of the state in a non-commercial capacity.",
+    "citation": "Estate and Trust Law (misapplied)",
+    "risk": "Pseudolegal",
+    "lineage": "Sovereign citizen seminars, 2010s"
+  },
+  {
+    "id": "bjw-001",
+    "teacher": "Brandon Joe Williams",
+    "doctrine": "Citizenship as a Contractual Illusion",
+    "summary": "Posits that U.S. citizenship is a voluntary contractual status, not a birthright, and that individuals can 'rescind' this contract to escape federal obligations like income tax.",
+    "citation": "14th Amendment (reinterpretation), Contract Law",
+    "risk": "Pseudolegal",
+    "lineage": "Podcasts, 2020s"
+  },
+  {
+    "id": "bjw-002",
+    "teacher": "Brandon Joe Williams",
+    "doctrine": "Taxation is Optional via Trust Structures",
+    "summary": "Teaches that creating complex trust structures can legally shield all assets and income from federal and state taxation by placing them outside the 'jurisdiction' of the IRS.",
+    "citation": "Internal Revenue Code, Trust Law (misapplied)",
+    "risk": "High",
+    "lineage": "Podcasts, 2020s"
+  }
+]

@@ -11,10 +11,14 @@ import RemedyView from './views/RemedyView';
 import LegalResourcesView from './views/LegalResourcesView';
 import VaultView from './views/VaultView';
 import ClauseGeneratorView from './views/ClauseGeneratorView';
+import DocumentParserView from './views/DocumentParserView';
+import AnalyticsView from './views/AnalyticsView';
+import ScannerView from './views/ScannerView';
+import ArchiveView from './views/ArchiveView';
 
 import './CockpitLayout.css';
 
-export type View = 'dashboard' | 'identity' | 'financial' | 'remedy' | 'library' | 'vault' | 'clause-generator';
+export type View = 'dashboard' | 'identity' | 'financial' | 'remedy' | 'library' | 'vault' | 'clause-generator' | 'document-parser' | 'analytics' | 'scanner' | 'archive';
 
 function App() {
   const [view, setView] = useState<View>('dashboard');
@@ -39,6 +43,14 @@ function App() {
         return <VaultView />;
       case 'clause-generator':
         return <ClauseGeneratorView />;
+      case 'document-parser':
+        return <DocumentParserView />;
+      case 'analytics':
+        return <AnalyticsView />;
+      case 'scanner':
+        return <ScannerView />;
+      case 'archive':
+        return <ArchiveView />;
       default:
         return <DashboardView />;
     }
@@ -48,25 +60,25 @@ function App() {
     <AppProvider>
       <NotepadProvider>
         <TransparencyProvider>
-          <div className="cockpit">
-            <header className="cockpit-header">
-              <h1 className="cockpit-title">OmniVeroBrix Restoration Cockpit</h1>
-              {/* Charter toggles can go here */}
-            </header>
-            <div className="cockpit-main">
-              <div className="cockpit-sidebar">
-                <Navbar view={view} setView={handleSetView} />
-              </div>
-              <div className="cockpit-content">
-                <main className="cockpit-drafting-panel">
-                  {renderView()}
-                </main>
-                <footer className="cockpit-provenance-footer">
-                  <p>Provenance Anchors: [Timestamp] [Hash Verification]</p>
-                </footer>
+            <div className="cockpit">
+              <header className="cockpit-header">
+                <h1 className="cockpit-title">OmniVeroBrix Restoration Cockpit</h1>
+                {/* Charter toggles can go here */}
+              </header>
+              <div className="cockpit-main">
+                <div className="cockpit-sidebar">
+                  <Navbar view={view} setView={handleSetView} />
+                </div>
+                <div className="cockpit-content">
+                  <main className="cockpit-drafting-panel">
+                    {renderView()}
+                  </main>
+                  <footer className="cockpit-provenance-footer">
+                    <p>Provenance Anchors: [Timestamp] [Hash Verification]</p>
+                  </footer>
+                </div>
               </div>
             </div>
-          </div>
         </TransparencyProvider>
       </NotepadProvider>
     </AppProvider>

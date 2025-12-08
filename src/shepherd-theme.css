@@ -1,0 +1,42 @@
+/* src/shepherd-theme.css */
+
+.shepherd-custom {
+  background: #2d3748; /* gray-800 */
+  border-radius: 0.5rem;
+  border: 1px solid #4a5568; /* gray-700 */
+}
+
+.shepherd-custom .shepherd-header {
+  background: #1a202c; /* gray-900 */
+  padding: 0.75rem 1rem;
+}
+
+.shepherd-custom .shepherd-text {
+  color: #e2e8f0; /* gray-300 */
+  padding: 1rem;
+}
+
+.shepherd-custom .shepherd-button {
+  background: #4299e1; /* blue-500 */
+  color: white;
+  margin-right: 0.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 0.25rem;
+  border: none;
+}
+
+.shepherd-custom .shepherd-button:hover {
+  background: #3182ce; /* blue-600 */
+}
+
+.shepherd-custom .shepherd-button.shepherd-button-secondary {
+  background: #4a5568; /* gray-700 */
+}
+
+.shepherd-custom .shepherd-button.shepherd-button-secondary:hover {
+  background: #2d3748; /* gray-800 */
+}
+
+.shepherd-custom .shepherd-arrow::before {
+  background: #2d3748; /* gray-800 */
+}

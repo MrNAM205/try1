@@ -55,5 +55,30 @@ export const gemini = {
     };
 
     return JSON.stringify(response, null, 2);
+  },
+
+  /**
+   * Scans text for jurisdictional keywords and provides analysis.
+   * Best for fast, targeted analysis.
+   * Recommended Model: Gemini 2.5 Flash
+   */
+  scanForJurisdiction: async (text: string): Promise<string> => {
+    await new Promise(resolve => setTimeout(resolve, 1000));
+
+    const keywords = ['joinder', 'jurisdiction', 'venue', 'consent'];
+    const findings = [];
+    const lowerText = text.toLowerCase();
+
+    for (const keyword of keywords) {
+      if (lowerText.includes(keyword)) {
+        findings.push({
+          keyword,
+          explanation: `The term '${keyword}' can be interpreted as a submission to a court's authority. This may unintentionally create a legal nexus you wish to avoid.`,
+          suggestion: `Consider using phrases like 'special appearance,' 'without prejudice,' or describing the parties and location without using legal terms of art.`
+        });
+      }
+    }
+
+    return JSON.stringify({ findings }, null, 2);
   }
 };
