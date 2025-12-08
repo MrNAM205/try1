@@ -1,4 +1,4 @@
-import { AffidavitType, LegalReference, ChecklistItem } from "../types";
+import { AffidavitType, LegalReference, ChecklistItem, LetterType } from "../types";
 
 export const LONG_FORM_BC_STEPS: ChecklistItem[] = [
     {
@@ -133,6 +133,21 @@ export const LEGAL_REFERENCES: LegalReference[] = [
         title: "Black's Law Dictionary",
         description: "An essential tool for understanding legal terminology. Many words have a different meaning in a legal context than in common usage. It is recommended to have a copy of Black's Law Dictionary (4th edition is often preferred) to understand the true meaning of legal documents.",
         url: "https://thelawdictionary.org/"
+    },
+    {
+        title: "The Declaration of Independence",
+        description: "The founding document of the United States, which asserts the principle of individual rights and the right to revolution.",
+        url: "https://www.archives.gov/founding-docs/declaration-transcript"
+    },
+    {
+        title: "Articles of Confederation",
+        description: "The first constitution of the United States, which established a weak central government and emphasized state sovereignty.",
+        url: "https://www.archives.gov/milestone-documents/articles-of-confederation"
+    },
+    {
+        title: "Magna Carta (1215)",
+        description: "A foundational document of English law that limited the power of the king and established the principle that everyone is subject to the law.",
+        url: "https://www.archives.gov/exhibits/featured-documents/magna-carta"
     }
 ];
 
@@ -237,5 +252,100 @@ export const AFFIDAVIT_TEMPLATES: Record<AffidavitType, string> = {
             _________________________
             [Your Name]
         `
-    };
-    
+};
+
+export const LETTER_TEMPLATES: Record<LetterType, string> = {
+    "Vital Records Request": `
+I request a certified long-form birth certificate for [Name, DOB], including the registration/file number, local file number, date registered, and registrar annotations. If any element is excluded, please provide the written policy or statute requiring exclusion and the appeal process. Kindly confirm the records custodian’s name.
+`,
+    "Denial Follow-up": `
+Please provide the specific statutory or administrative authority for denying inclusion of the registration/file number, the decision-maker’s name/title, and the formal appeals channel. I request this determination in writing.
+`,
+    "EDGAR/CUSIP Inquiry": `
+I am seeking CUSIP information associated with [Issuer/Trust name]. If this request is denied on privacy grounds, please cite the governing rule and provide the officer responsible for such determinations and the appeal procedure.
+`,
+    "UCC Filing Inquiry": `
+If this UCC-1 is rejected or flagged, please identify the specific UCC provisions or state administrative rules relied upon, provide the written policy regarding collateral descriptions and personal identifiers, and the steps for supervisory review.
+`,
+    "Vital Records Specificity Demand": `
+[Mailing Address]
+
+VIA CERTIFIED MAIL RETURN RECEIPT REQUESTED
+
+[Agency Name]
+[Agency Address]
+
+RE: DEMAND FOR COMPLETE ADMINISTRATIVE RECORD / NOTICE OF DEFICIENCY
+
+Subject Record: [Name on Certificate]
+Date of Birth: [Date of Birth]
+
+Statutory Authority: [Statutory Authority];
+
+Dear Registrar:
+
+I am writing to formally request the issuance of a complete, photostatic copy of the original birth registration ("Long Form," "Vault Copy," or "Book Copy") for the subject individual identified above.
+
+1. Right of Access
+Pursuant to [Right of Access Statute], I am the [Relationship to Registrant] of the registrant and possess a statutory right to access and obtain copies of this vital record.
+
+2. Notice of Deficiency in Standard Issuance
+I am aware that your office typically issues a "Computerized Abstract" (Short Form) in response to standard requests. Notice is hereby given that such an abstract is insufficient. The abstract fails to contain mandatory data elements required by [Mandatory Data Statute], specifically:
+The State File Number / Certificate Number.
+The Local Registration Number.
+The Date Filed with Local Registrar.
+
+3. Preemption of Privacy/Commingling Defense
+I anticipate your office may claim that the original source document contains confidential medical information (e.g., the mother's health history) and therefore cannot be released.
+This defense is invalid under [Commingling/Redaction Statute]. If the original record contains confidential health data, you are required by law to redact/mask that specific portion and provide the remainder of the document, including all administrative headers, footers, marginal notes, registration numbers, and file stamps.
+
+4. Demand for Production
+Please verify the existence of the record and issue the redacted Source Image/Vault Copy within [Number of Days] days of receipt of this notice. Enclosed is payment in the amount of $[Amount] as prescribed by law.
+
+Sincerely,
+`,
+    "UCC-1 Collateral Addendum": `
+UCC-1 FINANCING STATEMENT ADDENDUM
+
+DEBTOR: [DEBTOR Name]
+SECURED PARTY: [SECURED PARTY Name]
+
+COLLATERAL DESCRIPTION:
+Pursuant to UCC § 9-108, this Financing Statement covers the following types and items of property:
+
+1. Consumer Goods:
+All goods used or bought for use primarily for personal, family, or household purposes, including but not limited to electronic devices, jewelry, artwork, and personal transport vehicles.
+EXCLUSION: This description specifically excludes "household goods" as defined in 16 CFR § 444.1(i) (e.g., clothing, furniture, appliances, linens, china, wedding rings) to the extent that a non-possessory security interest in such goods is prohibited by the Federal Trade Commission Credit Practices Rule. This filing is strictly commercial in nature and complies with all federal consumer protection regulations.
+
+2. Investment Property:
+All securities accounts, security entitlements, and commodity contracts as defined in UCC § 9-102(a)(49). This includes all rights, title, and interest in any financial assets held by or for the benefit of the Debtor.
+
+NOTICE TO FILING OFFICER:
+This record is filed to perfect a security interest created by a consensual Commercial Security Agreement between the Debtor and Secured Party. The Debtor and Secured Party are distinct legal entities/capacities. This record is not intended for any improper purpose as defined in UCC § 9-516(b)(8). It does not target any public official or non-consenting third party.
+`,
+    "CUSIP Data Verification": `
+CUSIP Global Services
+c/o FactSet Research Systems Inc.
+45 Glover Avenue
+Norwalk, CT 06850
+
+RE: Securities Description Inquiry / Instrument Verification
+
+Target Identifier: [Target Identifier]
+
+Reference Entity:
+
+To the Data Integrity Unit:
+
+I am acting as a private market participant conducting due diligence regarding the financial instrument identified by the alphanumerics listed above. I request a Securities Description Report to verify if this identifier corresponds to an active, matured, or refunded CUSIP, ISIN, or CINS assignment within your database.
+
+Please provide the following data points pursuant to standard data transparency protocols:
+Issuer Name: (e.g., State of)
+Issue Description: (e.g., General Obligation Bond, Series)
+Dated Date & Maturity Date.
+
+If this identifier is not a valid CUSIP, please clarify if it corresponds to a Private Placement Number (PPN) or an internal control number used by the issuer. This request is for data verification purposes only and does not constitute a request for new number assignment.
+
+Sincerely,
+`
+};

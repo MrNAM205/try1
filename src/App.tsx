@@ -2,44 +2,42 @@ import { useState } from 'react';
 import { AppProvider } from './context/AppContext';
 import { NotepadProvider } from './context/NotepadContext';
 import { TransparencyProvider } from './context/TransparencyContext';
-import HomeView from './views/HomeView';
-import StatusView from './views/StatusView';
-import LetterGeneratorView from './views/LetterGeneratorView';
-import InteractiveView from './views/InteractiveView';
-import NotepadView from './views/NotepadView';
-import DischargeView from './views/DischargeView';
-import LegalResourcesView from './views/LegalResourcesView';
-import Sidebar from './components/Sidebar';
+import Navbar from './components/Navbar';
 
-export type View = 'home' | 'status' | 'letter-generator' | 'interactive' | 'notepad' | 'discharge' | 'legal-resources';
+import DashboardView from './views/DashboardView';
+import IdentityView from './views/IdentityView';
+import FinancialView from './views/FinancialView';
+import RemedyView from './views/RemedyView';
+import LegalResourcesView from './views/LegalResourcesView';
+import VaultView from './views/VaultView';
+
+import './CockpitLayout.css';
+
+export type View = 'dashboard' | 'identity' | 'financial' | 'remedy' | 'library' | 'vault';
 
 function App() {
-  const [view, setView] = useState<View>('home');
-  const [initialTab, setInitialTab] = useState<string | undefined>(undefined);
+  const [view, setView] = useState<View>('dashboard');
 
-  const handleSetView = (view: View, initialTab?: string) => {
+  const handleSetView = (view: View) => {
     setView(view);
-    setInitialTab(initialTab);
   }
 
   const renderView = () => {
     switch (view) {
-      case 'home':
-        return <HomeView />;
-      case 'status':
-        return <StatusView setView={handleSetView} initialTab={initialTab} />;
-      case 'letter-generator':
-        return <LetterGeneratorView />;
-      case 'interactive':
-        return <InteractiveView setView={handleSetView} />;
-      case 'notepad':
-        return <NotepadView />;
-      case 'discharge':
-        return <DischargeView />;
-      case 'legal-resources':
+      case 'dashboard':
+        return <DashboardView />;
+      case 'identity':
+        return <IdentityView />;
+      case 'financial':
+        return <FinancialView />;
+      case 'remedy':
+        return <RemedyView />;
+      case 'library':
         return <LegalResourcesView />;
+      case 'vault':
+        return <VaultView />;
       default:
-        return <HomeView />;
+        return <DashboardView />;
     }
   };
 
@@ -47,11 +45,24 @@ function App() {
     <AppProvider>
       <NotepadProvider>
         <TransparencyProvider>
-          <div className="flex h-screen bg-gray-100">
-            <Sidebar view={view} setView={handleSetView} />
-            <main className="flex-1 p-4 overflow-y-auto">
-              {renderView()}
-            </main>
+          <div className="cockpit">
+            <header className="cockpit-header">
+              <h1 className="cockpit-title">OmniVeroBrix Restoration Cockpit</h1>
+              {/* Charter toggles can go here */}
+            </header>
+            <div className="cockpit-main">
+              <div className="cockpit-sidebar">
+                <Navbar view={view} setView={handleSetView} />
+              </div>
+              <div className="cockpit-content">
+                <main className="cockpit-drafting-panel">
+                  {renderView()}
+                </main>
+                <footer className="cockpit-provenance-footer">
+                  <p>Provenance Anchors: [Timestamp] [Hash Verification]</p>
+                </footer>
+              </div>
+            </div>
           </div>
         </TransparencyProvider>
       </NotepadProvider>

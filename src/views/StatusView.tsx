@@ -4,16 +4,14 @@ import Scripts from '../components/Scripts';
 import Forms from '../components/Forms';
 import LegalReferences from '../components/LegalReferences';
 import { AppContext } from '../context/AppContext';
-import { View } from '../App';
 import { TransparencyContext } from '../context/TransparencyContext';
 import { AlertTriangle } from 'lucide-react';
 
 interface StatusViewProps {
-  setView: (view: View, initialTab?: string) => void;
   initialTab?: string;
 }
 
-const StatusView: React.FC<StatusViewProps> = ({ setView, initialTab }) => {
+const StatusView: React.FC<StatusViewProps> = ({ initialTab }) => {
   const [activeTab, setActiveTab] = useState(initialTab || '1');
   const { checklist, updateChecklist, longFormBcChecklist, updateLongFormBcChecklist } = useContext(AppContext);
   const { mode } = useContext(TransparencyContext);

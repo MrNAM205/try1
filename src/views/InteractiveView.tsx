@@ -3,7 +3,7 @@ import { SSN_VERIFICATION_STEPS } from '../data/interactive-scripts/ssn-verifica
 import { View } from '../App';
 
 interface InteractiveViewProps {
-  setView: (view: View, initialTab?: string) => void;
+  setView: (view: View) => void;
 }
 
 const InteractiveView: React.FC<InteractiveViewProps> = ({ setView }) => {
@@ -27,7 +27,7 @@ const InteractiveView: React.FC<InteractiveViewProps> = ({ setView }) => {
   };
 
   const handleCusipYes = () => {
-    setView('status', '4');
+    setView('identity');
   };
 
   const step = SSN_VERIFICATION_STEPS[currentStep];

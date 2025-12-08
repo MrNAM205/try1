@@ -1,0 +1,51 @@
+[
+  {
+    "id": "term-001",
+    "term": "Affidavit",
+    "definition": "A written statement confirmed by oath or affirmation, used as evidence in court.",
+    "source": "USCourts",
+    "citation": "Federal Rules of Civil Procedure"
+  },
+  {
+    "id": "term-002",
+    "term": "Corpus",
+    "definition": "The principal or capital sum of an estate or trust, as distinguished from income.",
+    "source": "Bouvier's Law Dictionary (1856)"
+  },
+  {
+    "id": "term-003",
+    "term": "Joinder",
+    "definition": "The joining together of multiple parties or claims in a single lawsuit.",
+    "source": "Ballentine's Law Dictionary"
+  },
+  {
+    "id": "term-004",
+    "term": "Jurisdiction",
+    "definition": "The authority of a court to hear and decide a case.",
+    "source": "USCourts"
+  },
+  {
+    "id": "term-005",
+    "term": "Lien",
+    "definition": "A legal claim or right against property as security for a debt.",
+    "source": "DOJ Glossary"
+  },
+  {
+    "id": "term-006",
+    "term": "Promissory Note",
+    "definition": "A written promise to pay a specified sum of money to a designated person.",
+    "source": "Bouvier's Law Dictionary (1856)"
+  },
+  {
+    "id": "term-007",
+    "term": "Trustee",
+    "definition": "A person who holds or manages property for the benefit of another.",
+    "source": "Ballentine's Law Dictionary"
+  },
+  {
+    "id": "term-008",
+    "term": "Venue",
+    "definition": "The proper or most convenient location for trial of a case.",
+    "source": "USCourts"
+  }
+]
