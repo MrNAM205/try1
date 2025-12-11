@@ -1,3 +1,14 @@
+/*
+### Anchor Definition
+**Authoritative Source**: Scalia & Garner, *Reading Law: The Interpretation of Legal Texts*; Sutherland, *Statutes and Statutory Construction*.
+**Definition**: Statutory Interpretation is the process by which courts interpret and apply legislation. The "Canons of Construction" are the established maxims and presumptions, both semantic and substantive, used by the judiciary to analyze the meaning of legal texts.
+
+### Strategic Commentary
+This component scans legal documents for semantic patterns, terms of art, and language that may have a specific legal construction. It acts as an early-warning system, identifying potentially ambiguous language and flagging terms that are subject to established canons of construction. This rebuts claims of ignorance by demonstrating a deliberate and scholarly analysis of the document's text.
+
+### Ethos Integration
+Archived as a sovereign act of interpretation. This is a ceremonial act of close reading, ensuring remedy flows from a deep understanding of the language of the law.
+*/
 import React, { useState } from 'react';
 import { gemini } from '../services/gemini';
 import { Loader2, AlertCircle, Search } from 'lucide-react';

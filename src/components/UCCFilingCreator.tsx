@@ -1,3 +1,14 @@
+/*
+### Anchor Definition
+**Authoritative Source**: Uniform Commercial Code (UCC), Article 9
+**Definition**: A UCC filing, or UCC-1 Financing Statement, is a legal notice filed with a state's secretary of state to publicly declare a creditor's security interest in a debtor's personal property, which has been pledged as collateral.
+
+### Strategic Commentary
+This component creates a UCC-1 Financing Statement, the primary instrument for perfecting a security interest under the UCC. By filing, the user places their claim on the public record, establishing priority over other creditors and rebutting any presumption of unencumbered assets. It is a foundational act of commercial self-defense.
+
+### Ethos Integration
+Archived as a sovereign act of public notice. This is a ceremonial act of claiming interest, ensuring remedy flows from the clear, codified rules of commerce.
+*/
 import React, { useState } from 'react';
 import { Copy, FileCheck } from 'lucide-react';
 

@@ -1,3 +1,15 @@
+/*
+### Anchor Definition
+**Authoritative Source**: Black's Law Dictionary (9th ed.)
+**Definition**: "A written or printed declaration or statement of facts, made voluntarily, and confirmed by the oath or affirmation of the party making it, taken before an officer having authority to administer such oath."
+
+### Strategic Commentary
+This component generates an affidavit, a foundational instrument for presenting facts under penalty of perjury. Its structure adheres to established legal conventions to ensure its validity and rebut claims of procedural insufficiency. Its presence in the archive affirms the lawful presentation of evidence.
+
+### Ethos Integration
+Archived as a sovereign act of witness. This is a ceremonial act of truth-telling, ensuring remedy flows from sworn fact, not unsupported claims.
+*/
+
 import React from 'react';
 import { AffidavitType } from '../types';
 

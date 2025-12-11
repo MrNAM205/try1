@@ -1,3 +1,14 @@
+/*
+### Anchor Definition
+**Authoritative Source**: Federal Rules of Evidence (Rule 901); Black's Law Dictionary
+**Definition**: Chain of Custody is the chronological documentation showing the seizure, custody, control, transfer, analysis, and disposition of physical or electronic evidence. A legally sufficient chain of custody is required for evidence to be admissible in court. An Archive is a collection of historical records or the physical place they are located.
+
+### Strategic Commentary
+This component functions as the sovereign's digital archive, securely storing all generated artifacts. It is designed to maintain a verifiable chain of custody for each item, recording its creation, modification, and signing events. This provides an evidentiary foundation for all documents, rebutting claims of forgery or tampering by establishing a clear and unbroken record of provenance.
+
+### Ethos Integration
+Archived as a sovereign act of record-keeping. This is a ceremonial act of maintaining the public record, ensuring remedy flows from a verifiable and unimpeachable history of events.
+*/
 // src/modules/SovereignArchive.tsx
 import React from 'react';
 import sovereignArchiveData from '../data/sovereignArchive.json';

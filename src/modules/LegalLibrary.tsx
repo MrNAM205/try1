@@ -1,3 +1,14 @@
+/*
+### Anchor Definition
+**Authoritative Source**: American Association of Law Libraries (AALL) Principles & Standards
+**Definition**: A law library is a curated collection of legal resources, including primary sources (case law, statutes) and secondary sources (treatises, journals), designed to facilitate legal research and promote access to justice.
+
+### Strategic Commentary
+This module serves as the central law library for the cockpit, providing access to a repository of legal authorities and foundational texts. Its purpose is to ensure that all user actions and generated artifacts are informed by and can be traced back to established legal principles. This rebuts claims of operating without legal basis by providing a comprehensive, accessible research framework.
+
+### Ethos Integration
+Archived as a sovereign act of study and research. This is a ceremonial act of building knowledge, ensuring remedy flows from an educated and well-researched position in law.
+*/
 // src/modules/LegalLibrary.tsx
 import { useState, useEffect } from 'react';
 import { getTerms } from '../lib/store';

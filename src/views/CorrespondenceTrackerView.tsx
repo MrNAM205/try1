@@ -1,3 +1,14 @@
+/*
+### Anchor Definition
+**Authoritative Source**: U.S. Constitution (Due Process Clauses); Black's Law Dictionary
+**Definition**: Legal Notice is a formal notification required by law or contract that informs a party of a fact, demand, or legal proceeding, thereby providing them an opportunity to respond.
+
+### Strategic Commentary
+This component provides a view for tracking all formal correspondence. It creates a chronological record of all notices sent and received, providing a clear timeline of communication. This is critical for proving that notice was given or received, and for rebutting claims of procedural defects in communication.
+
+### Ethos Integration
+Archived as a sovereign act of diligence. This is a ceremonial act of tracking one's own affairs, ensuring remedy flows from a well-documented and orderly process.
+*/
 import React, { useState, useEffect } from 'react';
 import { CORRESPONDENCE_ITEMS } from '../data/correspondence';
 import { CorrespondenceItem } from '../types';

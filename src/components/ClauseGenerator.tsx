@@ -1,3 +1,14 @@
+/*
+### Anchor Definition
+**Authoritative Source**: Black's Law Dictionary
+**Definition**: A distinct section, paragraph, or provision in a legal document (such as a contract, deed, will, or statute) that relates to a particular point or addresses a specific matter.
+
+### Strategic Commentary
+This component generates specific, tailored clauses for insertion into legal documents. Its purpose is to ensure that user-generated artifacts are built from precise, well-defined legal concepts, thereby strengthening their validity and rebutting claims of vagueness or ambiguity. Each clause is a modular legal statement.
+
+### Ethos Integration
+Archived as a sovereign act of linguistic precision. This is a ceremonial act of clear statement, ensuring remedy flows from unambiguous and well-constructed legal arguments.
+*/
 import React, { useState } from 'react';
 import { gemini } from '../services/gemini';
 import { Loader2, AlertTriangle, Lightbulb, FileText } from 'lucide-react';

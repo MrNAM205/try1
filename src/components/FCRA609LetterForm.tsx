@@ -1,3 +1,14 @@
+/*
+### Anchor Definition
+**Authoritative Source**: Fair Credit Reporting Act (FCRA), 15 U.S.C. § 1681g (Section 609)
+**Definition**: Section 609 of the FCRA requires consumer reporting agencies, upon request, to disclose all information in a consumer's file, including the sources of that information. A "609 letter" is a consumer's formal request for this disclosure.
+
+### Strategic Commentary
+This component generates a formal request under FCRA Section 609, demanding full disclosure of the sources of information on a credit report. It is a foundational tool for credit report auditing, forcing agencies to either verify information or remove it. This challenges the presumption of accuracy and shifts the burden of proof to the reporting agency.
+
+### Ethos Integration
+Archived as a sovereign act of financial audit. This is a ceremonial demand for transparency, ensuring remedy flows from holding data furnishers accountable to federal law.
+*/
 import React, { useState } from 'react';
 import { LETTER_TEMPLATES } from '../data/content';
 import { Copy, FileCheck } from 'lucide-react';

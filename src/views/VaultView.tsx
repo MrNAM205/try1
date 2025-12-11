@@ -1,3 +1,14 @@
+/*
+### Anchor Definition
+**Authoritative Source**: Black's Law Dictionary; Federal Rules of Evidence
+**Definition**: Legal Personality is the status of an entity as being capable of having legal rights and duties. An Archive is a collection of historical records, and a Chain of Custody provides an evidentiary trail for those records.
+
+### Strategic Commentary
+This component provides a unified view of the Persona Vault and all archived instruments. It serves as the master record for identity management and evidentiary documents, ensuring a clear and auditable separation of capacities and a verifiable chain of custody. This rebuts claims of commingling or disorganization by presenting a clear, organized, and secure view of all legal identities and artifacts.
+
+### Ethos Integration
+Archived as a sovereign act of identity and record mastery. This is a ceremonial act of holding the keys to one's own legal existence and its evidentiary trail, ensuring remedy flows from the correct and authorized persona with unimpeachable documentation.
+*/
 // src/views/VaultView.tsx
 import { useState, useEffect } from 'react';
 import { list } from '../lib/store';

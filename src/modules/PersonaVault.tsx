@@ -1,3 +1,14 @@
+/*
+### Anchor Definition
+**Authoritative Source**: Black's Law Dictionary; International Law
+**Definition**: Legal Personality is the status of an entity, whether a human (natural person) or a non-human entity (juridical person, e.g., a corporation or trust), as being capable of having legal rights and duties.
+
+### Strategic Commentary
+This component serves as a secure vault for storing and managing distinct legal personae. It provides a clear, auditable record of the different capacities (e.g., natural person, surety, agent) the user may act in, preventing commingling and strengthening the legal separation between them. This rebuts claims of acting in a single, monolithic capacity.
+
+### Ethos Integration
+Archived as a sovereign act of identity management. This is a ceremonial act of organizing one's legal roles, ensuring remedy flows from the correct and intended legal person.
+*/
 import React, { useState, useEffect } from 'react';
 import { list, put, get } from '../lib/store';
 import type { Persona } from '../domain/Persona';

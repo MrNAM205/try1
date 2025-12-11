@@ -1,3 +1,14 @@
+/*
+### Anchor Definition
+**Authoritative Source**: Uniform Commercial Code (U.C.C.) § 3-303
+**Definition**: The "Accepted for Value" (A4V) doctrine is a principle of commercial law whereby an individual accepts a negotiable instrument with a qualified endorsement, thereby recognizing the instrument's value and becoming a "holder in due course" with the right to enforce it.
+
+### Strategic Commentary
+This component facilitates the "Accepted for Value" process, a core remedy within commercial law for settling public debts. By creating a formal acceptance, the user transforms a liability into a negotiable instrument, rebutting claims of non-payment by asserting a superior claim as the holder in due course.
+
+### Ethos Integration
+Archived as a sovereign act of commercial settlement. This is a ceremonial act of balancing accounts, ensuring remedy flows from the established principles of commerce and equity.
+*/
 import React, { useState } from 'react';
 import { AFFIDAVIT_TEMPLATES } from '../data/content';
 import { Copy, FileCheck, PlusCircle } from 'lucide-react';

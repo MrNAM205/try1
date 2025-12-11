@@ -1,3 +1,14 @@
+/*
+### Anchor Definition
+**Authoritative Source**: Basel Committee on Banking Supervision; Corporate Governance Principles
+**Definition**: Legal risk is the potential for loss arising from ambiguity in the law, changes in law, or failure to comply with laws, regulations, or contractual obligations. It encompasses the possibility of lawsuits, adverse judgments, or unenforceable contracts.
+
+### Strategic Commentary
+This component visualizes and assesses legal risk associated with various claims and artifacts. Its purpose is to provide the user with a clear understanding of potential vulnerabilities, enabling them to make informed strategic decisions. This rebuts claims of recklessness by demonstrating a calculated and aware approach to remedy.
+
+### Ethos Integration
+Archived as a sovereign act of strategic assessment. This is a ceremonial act of foresight, ensuring remedy flows from a conscious and deliberate evaluation of the legal landscape.
+*/
 import React from 'react';
 import { AlertTriangle } from 'lucide-react';
 
